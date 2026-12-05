@@ -17,7 +17,7 @@ The Manufacturing Document Management System (MDMS) was developed as an academic
 |---|---|
 | Project Type | Academic Group Project |
 | University | Universiti Tunku Abdul Rahman (UTAR) |
-| Development Platform | IniState |
+| Development Platform | Inistate |
 | Development Approach | Low-Code/No-Code (LCNC) |
 | Team Size | 3 |
 
@@ -73,7 +73,7 @@ The Manufacturing Document Management System (MDMS) was developed as an academic
 
 ## Technologies and Concepts
 
-- IniState
+- Inistate
 - Low-Code/No-Code Application Development
 - Business Process Automation
 - Systems Analysis and Design
