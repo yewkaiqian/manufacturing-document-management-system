@@ -94,7 +94,7 @@ The project was completed in two phases, covering system analysis, design and im
 - Database design
 - Input and output design
 
-[View Systems Analysis and Design Report](documentation/System-Analysis-and-Design.pdf)
+[View Systems Analysis and Design Report](System-Analysis-and-Design.pdf)
 
 ### Phase 2: System Implementation
 
@@ -106,7 +106,7 @@ The project was completed in two phases, covering system analysis, design and im
 - System maintenance procedures
 - User guide
 
-[View System Implementation Report](documentation/System-Implementation.pdf)
+[View System Implementation Report](System-Implementation.pdf)
 
 ## Learning Outcomes
 
